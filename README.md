@@ -16,6 +16,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v22 | [`v22`](https://github.com/chainguard-actions/dawidd6-action-send-mail/tree/v22) | [`67ce355`](https://github.com/dawidd6/action-send-mail/commit/67ce3558d613188179559c61d3565140cf389968) | [`HARDENING.md`](https://github.com/chainguard-actions/dawidd6-action-send-mail/blob/v22/HARDENING.md) |
 | v23 | [`v23`](https://github.com/chainguard-actions/dawidd6-action-send-mail/tree/v23) | [`47af4a1`](https://github.com/dawidd6/action-send-mail/commit/47af4a10b540781705f283a2cf1a9650713ac795) | [`HARDENING.md`](https://github.com/chainguard-actions/dawidd6-action-send-mail/blob/v23/HARDENING.md) |
 | v24 | [`v24`](https://github.com/chainguard-actions/dawidd6-action-send-mail/tree/v24) | [`27bf7a8`](https://github.com/dawidd6/action-send-mail/commit/27bf7a883db6de205849f760badd38a1a3ce0dd0) | [`HARDENING.md`](https://github.com/chainguard-actions/dawidd6-action-send-mail/blob/v24/HARDENING.md) |
+| v25 | [`v25`](https://github.com/chainguard-actions/dawidd6-action-send-mail/tree/v25) | [`23dcd4c`](https://github.com/dawidd6/action-send-mail/commit/23dcd4cda5c371c0d0ce1dc09d65d627bf91018d) | [`HARDENING.md`](https://github.com/chainguard-actions/dawidd6-action-send-mail/blob/v25/HARDENING.md) |
 
 ## Privacy
 
